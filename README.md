@@ -2,29 +2,19 @@
 <td><img src="https://64.media.tumblr.com/8a8aff782e4c2d40d9ad826116237418/d0fba3eb924b4a7c-dd/s540x810/1eea7543be7b9730a09b84069ead3e2fa3ca019d.gifv" alt="Stamp 1" width="700" height="30"></td>
 </p>
 
-<p align="center">⋆.♱ c+h pls pls plss. always offtab unless u see me talking to some1⠀ </p>
+##
 
-
-
-<p align="center">
-  <img src="https://64.media.tumblr.com/f50a2a770c7aba251a364057e7f68cc2/c84186c602beb553-99/s500x750/9038d1e536f3364f52bb118bd964c17ce3b277bd.pnj" alt="Description" width="300">
-</p>
-
-# <p align="center">₊⁺ ૮꒰ •͈ ·̭ •͈ ꒱ა ⁺₊</p>
 
 
 <p align="center">
     <tr>
-      <td><img src="https://64.media.tumblr.com/419b2461712dbeec71ac15c4937fb03c/310ada38a7ad53d4-6b/s100x200/fd12de889ec1d2c33e03e252670809cda2a79f28.pnj" alt="Stamp 1" width="90" height="60"></td>
-   <td><img src="https://64.media.tumblr.com/96adb26c2e55ff1c7acb2a2b3a5af94c/32051e3da15166aa-55/s250x400/83486e0ad75d541cfdaf9bd8f1b9b5ef6abde1e2.pnj" alt="Stamp 1" width="90" height="60"></td>
-      <td><img src="https://64.media.tumblr.com/8a057391887d559dda7b46a5abc4b80d/c73a6c4c64e0f722-82/s100x200/e0ae1d3af299d62eecba48bc44310d7e787acb60.pnj" alt="Stamp 1" width="90" height="60"></td>
-      <td><img src="https://64.media.tumblr.com/4fc73c6c81fc3d44b28930096c4d3672/8a046a744851435f-38/s250x400/b52ae9dd4b176f07dfb2b1796ef224ee33aba3e0.pnj" alt="Stamp 1" width="90" height="60"></td>
+      <td><img src="https://64.media.tumblr.com/47a0635a46f55d946d58dd5e477c4ca0/ac2a5242892c68a4-a6/s640x960/c824ca70897fefd1b15675994c3f7b3f9164f26c.gifv" alt="Stamp 1" width="500" height="400"></td>
 </p>
 
-<p align="center">
-    <tr>
-      <td><img src="https://64.media.tumblr.com/eeec5a9b1cde4ed93d440ba0cdcb62ca/13c53b5c390a1a55-6b/s100x200/9ab694924af62967d77394d66d774e92ef0a9ecf.gifv" alt="Stamp 1" width="100" height="40"></td>
-</p>
+
+
+
+
 
 
 
