@@ -8,7 +8,7 @@
 
 <p align="center">
     <tr>
-      <td><img src="https://64.media.tumblr.com/e547b941e0004512444edb732aec9588/1461a02a45cf6afe-c0/s640x960/1e9c750bc4224a1171ce6e0a30b12d5cd8715d34.pnj" alt="Stamp 1" width="500" height="400"></td>
+      <td><img src="https://i.pinimg.com/736x/cf/1d/41/cf1d413f84a1871838e3936aee332a69.jpg" alt="Stamp 1" width="500" height="400"></td>
 </p>
 
 
