@@ -18,7 +18,7 @@
 
 
 
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀[prnscc](https://prns.cc/gaewsh)⠀⠀[straw](https://deadbeatnightlife.straw.page/)⠀⠀ [ata](https://talleyrand.atabook.org/)
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀[ata](https://talleyrand.atabook.org/)
 <p align="center">
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fredericka+the+Great&pause=1000&color=88280DA1&width=435&lines=will+you+send+me+a+sign+%2C;to+show+me+that+youre+up+there%3F" alt="Typing SVG" /></a>
 </p>
