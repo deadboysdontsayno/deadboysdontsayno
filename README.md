@@ -17,10 +17,15 @@
 
 
 <p align="center">
-    <tr>
-      https://talleyrand.atabook.org
-        https://decomytree.net/t/PgXGCy
+  <a href="https://decomytree.net/t/PgXGCy">decomytree</a> •
+  <a href="https://talleyrand.atabook.org">ata</a> •
+  <a href="https://prns.cc/plalh">prns</a>
 </p>
+
+
+
+
+
 
 
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
