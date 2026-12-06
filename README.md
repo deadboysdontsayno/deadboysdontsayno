@@ -44,3 +44,8 @@
 <p align="center">
 <td><img src="https://64.media.tumblr.com/ba262a71cf80d96d2cb8a9c81bb97546/5e0ee0d65d49b4fd-60/s1280x1920/944330f2cbc59adf3c86fdab4b07dd800f2eef29.pnj" alt="Stamp 1" width="700" height="200"></td>
 </p>
+
+<p align="center">
+<td><img src="https://64.media.tumblr.com/e0763af4fc00d0efa1591d33cc430ef0/f27a29ad26213200-d3/s1280x1920/591a27252bada84419067b21d3e25bf51f0f040a.pnj" alt="Stamp 1" width="700" height="200"></td>
+</p>
+12/6/2026
